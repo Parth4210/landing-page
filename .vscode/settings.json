@@ -1,0 +1,36 @@
+{
+  "editor.suggest.enabled": true,
+  "editor.quickSuggestions": {
+    "other": true,
+    "comments": false,
+    "strings": true
+  },
+  "editor.tabCompletion": "on",
+  "editor.suggestOnTriggerCharacters": true,
+  "editor.suggest.showWords": true,
+  "editor.wordBasedSuggestions": "matchingDocuments",
+  "editor.parameterHints.enabled": true,
+  "editor.inlineSuggest.enabled": true,
+  "editor.semanticHighlighting.enabled": true,
+  "editor.hover.enabled": "on",
+  "emmet.includeLanguages": {
+    "javascript": "javascriptreact",
+    "vue-html": "html",
+    "plaintext": "html"
+  },
+  "files.associations": {
+    "*.html": "html",
+    "*.css": "css",
+    "*.js": "javascript",
+    "*.ts": "typescript"
+  },
+  "html.suggest.angular1": true,
+  "html.suggest.html5": true,
+  "html.format.enable": true,
+  "css.validate": true,
+  "scss.validate": true,
+  "less.validate": true,
+  "typescript.suggest.enabled": true,
+  "javascript.suggest.enabled": true,
+  "javascript.suggest.autoImports": true
+}

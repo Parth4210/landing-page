@@ -1,0 +1,202 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,700;1,300&display=swap');
+
+*{
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+}
+
+header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 200px;
+  background-color: #1F2937;
+}
+
+h1.logo{
+  color: #f9faf8;
+  font-size: 24px;
+}
+
+header .right{
+  display: flex;
+  gap: 30px;
+}
+
+.hlink{
+  color: #BCC0C6;
+  font-size: 18px;
+  text-decoration: none;
+}
+
+.aboutContainer{
+  background-color: #1F2937;
+  padding: 100px 200px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.aboutContainer .left{
+  display: flex;
+  flex-direction: column;
+  width: 450px;
+  gap: 15px;
+}
+
+.left h1{
+  color: #F9FAF8;
+  font-weight: 900;
+  font-size: 48px;
+}
+.left p{
+  color: #E5E7EB;
+  font-size: 18px;
+
+}
+
+.left button{
+  font-weight: 600;
+  font-size: 15px;
+  color: white;
+  background-color: #3B82F6;
+  border-radius: 10px;
+  width: 130px;
+  height: 35px;
+}
+
+.aboutContainer .right{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #6D747D;
+  color: white;
+  width: 500px;
+  height: 260px;
+}
+
+.randomInfo{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  margin-top: 60px;
+}
+
+.container{
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 50px;
+}
+
+.container .card{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  text-align: center;
+  gap: 7px;
+}
+
+.box{
+  border: 4px solid #3B82F6;
+  border-radius: 12px;
+  width: 160px;
+  height: 160px;
+}
+
+.card .boxText{
+  color: #B5B9BF;
+  width: 150px;
+  height: 160px;
+  font-weight: 900;
+}
+
+.someRandomInfo{
+  font-size: 36px;
+  color: #1f2937;
+  font-weight: 900;
+}
+
+.quote{
+  display: flex;
+  /* text-align: justify; */
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #E5E7EB;
+  height: 450px;
+}
+
+.quoteText{
+  font-family: 'Inter', sans-serif;
+  font-style: italic;
+  width: 50%;
+  width: 55vw;
+  font-size: 36px;
+  color: #313A48;
+  font-weight: 300;
+}
+
+.author{
+  font-weight: 900;
+  font-size: 25px;
+  margin-left: 600px;
+  /* margin-top: 20px; */
+}
+
+.signUpCard{
+  height: 50vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.signUpCard .card{
+  background-color: #3B82F6;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 70vw;
+  height: 150px;
+  border-radius: 10px;
+}
+
+.signUpCard .card .left{
+  display: flex;
+  flex-direction: column;
+}
+
+.signUpCard .card .left h1{
+  font-size: 22px;
+}
+
+.right button{
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  border: 2px solid #FFFFFF;
+  background-color: transparent;
+  color: white;
+  padding: 10px 40px;
+  font-size: 16px;
+  font-weight: 700;
+  border-radius: 8px;
+  text-align: center;
+}
+
+footer{
+  background-color: #1F2937;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #E5E7EB;
+  font-size: 16px;
+  font-weight: 300;
+  height: 8vw;
+}
